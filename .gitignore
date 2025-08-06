@@ -1,0 +1,6 @@
+# Ignore generated image folders
+h2_images/
+exp_images/
+
+# Ignore environment variable secrets
+.env

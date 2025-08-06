@@ -1,0 +1,23 @@
+# Core libraries
+pdfplumber==0.11.7
+pdf2image==1.17.0
+pytesseract==0.3.13
+ocrmypdf==16.10.4
+pypdf==5.7.0
+Pillow==11.2.1
+numpy==2.0.2
+pandas==2.2.2
+rapidfuzz==3.13.0
+
+# LLM/Gemini
+openai==1.93.0
+google-generativeai==0.8.5
+httpx==0.28.1
+
+# API framework
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+
+# Excel file support
+openpyxl==3.1.2
+
